@@ -266,7 +266,7 @@ function App() {
           <div className="wrap center">
             <h2 className="display rv">A Date To Remember</h2>
             <p className="sub rv">Some dates become memories before they even arrive.</p>
-            <div id="reveal" className={`rcard rv ${revealed ? 'done' : ''}`}>
+            <div id="reveal" className={`rcard rv ${revealed ? 'done in' : ''}`}>
               <div className="gdate"><small>Sunday</small><b>13</b><span>December</span><em>2026</em></div>
               <div
                 id="panel"
